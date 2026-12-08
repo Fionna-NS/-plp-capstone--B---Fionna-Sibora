@@ -78,7 +78,7 @@ Run the notebooks in order: `01_cleaning.ipynb` creates `pesapap.db`, which the 
 
 ## Dashboard
 
-Live Looker Studio dashboard: **<paste your public link here>**
+Live Looker Studio dashboard: **<https://datastudio.google.com/reporting/0f802c51-7fd8-4f68-b669-448db718f915>**
 A screenshot is saved at `reports/dashboard.png`.
 
 ## Author
