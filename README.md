@@ -60,7 +60,7 @@ reports/
 ## How to run
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
+git clone https://github.com/<Fionna-NS>/<repo-name>.git
 cd <repo-name>
 pip install -r requirements.txt
 
