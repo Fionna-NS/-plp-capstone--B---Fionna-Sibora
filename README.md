@@ -60,8 +60,8 @@ reports/
 ## How to run
 
 ```bash
-git clone https://github.com/<Fionna-NS>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/Fionna-NS/-plp-capstone--B---Fionna-Sibora.git
+cd plp-capstone--B---Fionna-Sibora.
 pip install -r requirements.txt
 
 # optional: regenerate the data (identical output every time, seed 77)
