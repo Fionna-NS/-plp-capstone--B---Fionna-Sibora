@@ -85,4 +85,4 @@ A screenshot is saved at `reports/dashboard.png`.
 
 **Fionna Nchagwa Sibora**
 1MILLION DEV COHORTS, PLP Data Analysis capstone
-GitHub: <your GitHub link> | LinkedIn: <your LinkedIn link> | Email: <your email>
+GitHub: <https://github.com/Fionna-NS> | LinkedIn: <www.linkedin.com/in/fionna-sibora-413612430> | Email: <fionnans24@gmail.com>
